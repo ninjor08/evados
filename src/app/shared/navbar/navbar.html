@@ -1,0 +1,13 @@
+<nav style="background:black; padding:10px;">
+  
+  <a routerLink="/" style="color:white; margin-right:10px;">Login</a>
+  <a routerLink="/register" style="color:white; margin-right:10px;">Registro</a>
+
+  <!-- Mostrar solo si está autenticado -->
+  <a *ngIf="auth.isLogged()" routerLink="/staff" style="color:white; margin-right:10px;">
+    Staff
+  </a>
+
+  <button *ngIf="auth.isLogged()" (click)="logout()">Cerrar Sesión</button>
+
+</nav>

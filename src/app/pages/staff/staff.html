@@ -1,0 +1,7 @@
+<h2>Personajes Futurama</h2>
+
+<div *ngFor="let character of characters" style="border:1px solid gray; margin:10px; padding:10px;">
+  <img [src]="character.images.main" width="150">
+  <h3>{{ character.name}}</h3>
+  <p>Género: {{ character.gender }}</p>
+</div>
